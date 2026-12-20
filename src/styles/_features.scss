@@ -65,7 +65,8 @@
     width: 543px;
     height: 301px;
 
-    background-color: #0c797a;
+    background-color: #d6ecec;
+    isolation: isolate;
   }
 
   &__image {
@@ -75,6 +76,12 @@
     height: 100%;
 
     object-fit: contain;
-    background-color: #0c797a;
+    mix-blend-mode: darken;
+  }
+
+  &__sound-title,
+  &__group-11,
+  &__group-3 {
+    display: none;
   }
 }
