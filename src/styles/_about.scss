@@ -4,7 +4,7 @@
   display: flex;
   justify-content: center;
 
-  width: 846px;
+  width: min(846px, calc(100% - 48px));
   height: 520px;
   margin: 170px auto 0;
 
@@ -13,31 +13,43 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
+
+    transition: transform 0.3s ease;
+
+    &:hover {
+      transform: scale(1.03);
+    }
   }
 }
 
 .about-us {
   display: grid;
-  grid-template-columns: 582px 582px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   column-gap: 30px;
 
-  width: 1194px;
+  width: min(1194px, calc(100% - 48px));
   height: 388px;
   margin: 170px auto 0;
 
   &__image {
     display: block;
-    width: 582px;
+    width: 100%;
     height: 388px;
     object-fit: cover;
+
+    transition: transform 0.3s ease;
+
+    &:hover {
+      transform: scale(1.02);
+    }
   }
 
   &__content {
-    width: 582px;
+    width: 100%;
   }
 
   &__title {
-    width: 582px;
+    width: 100%;
     height: 140px;
     margin: 0;
 
@@ -49,7 +61,7 @@
   }
 
   &__description {
-    width: 582px;
+    width: 100%;
     height: 96px;
     margin: 30px 0 0;
 
@@ -70,6 +82,8 @@
   }
 
   &__link {
+    cursor: pointer;
+
     display: block;
 
     width: fit-content;
@@ -95,20 +109,20 @@
 
 .about-eye {
   display: grid;
-  grid-template-columns: 582px 582px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   column-gap: 30px;
 
-  width: 1194px;
+  width: min(1194px, calc(100% - 48px));
   height: 388px;
   margin: 170px auto 0;
 
   &__content {
-    width: 582px;
+    width: 100%;
     height: 252px;
   }
 
   &__title {
-    width: 582px;
+    width: 100%;
     height: 70px;
     margin: 0;
 
@@ -120,7 +134,7 @@
   }
 
   &__description {
-    width: 582px;
+    width: 100%;
     height: 72px;
     margin: 30px 0 0;
 
@@ -141,6 +155,8 @@
   }
 
   &__link {
+    cursor: pointer;
+
     display: block;
 
     width: fit-content;
@@ -165,8 +181,87 @@
 
   &__image {
     display: block;
-    width: 582px;
+    width: 100%;
     height: 388px;
     object-fit: cover;
+
+    transition: transform 0.3s ease;
+
+    &:hover {
+      transform: scale(1.02);
+    }
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 1233px) and (min-width: 701px) {
+  .crop-image {
+    width: min(700px, calc(100% - 48px));
+    height: auto;
+    aspect-ratio: 846 / 520;
+    margin-top: 140px;
+  }
+
+  .about-us {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    column-gap: 20px;
+    width: min(700px, calc(100% - 48px));
+    height: auto;
+    margin-top: 140px;
+
+    &__image {
+      height: 415px;
+    }
+
+    &__title {
+      height: auto;
+      font-size: 36px;
+      line-height: 46px;
+    }
+
+    &__description {
+      height: auto;
+      margin-top: 30px;
+      font-size: 14px;
+      line-height: 21px;
+    }
+
+    &__link {
+      margin-top: 40px;
+    }
+  }
+
+  .about-eye {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    column-gap: 20px;
+    width: min(700px, calc(100% - 48px));
+    height: auto;
+    margin-top: 140px;
+
+    &__content {
+      height: auto;
+    }
+
+    &__title {
+      height: auto;
+      font-size: 36px;
+      line-height: 46px;
+    }
+
+    &__description {
+      height: auto;
+      margin-top: 30px;
+      font-size: 14px;
+      line-height: 21px;
+    }
+
+    &__link {
+      margin-top: 40px;
+    }
+
+    &__image {
+      height: 415px;
+    }
   }
 }

@@ -1,3 +1,4 @@
+
 .benefits {
   width: 100%;
   height: 424px;
@@ -16,6 +17,8 @@
   }
 
   &__link {
+    cursor: pointer;
+
     font-size: 14px;
     font-weight: 400;
     line-height: 20px;
@@ -37,10 +40,10 @@
 
   &__cards {
     display: grid;
-    grid-template-columns: repeat(4, 276px);
+    grid-template-columns: repeat(4, minmax(0, 276px));
     column-gap: 30px;
 
-    width: 1194px;
+    width: min(1194px, calc(100% - 48px));
     margin: 62px auto 0;
   }
 }
@@ -50,7 +53,8 @@
   flex-direction: column;
   align-items: center;
 
-  width: 276px;
+  width: 100%;
+  min-width: 0;
 
   text-align: center;
 
@@ -59,6 +63,15 @@
     width: 70px;
     height: 50px;
     object-fit: contain;
+
+    transition:
+      transform 0.3s ease,
+      opacity 0.3s ease;
+
+    &:hover {
+      transform: scale(1.12);
+      opacity: 0.8;
+    }
   }
 
   &__title {
@@ -66,6 +79,7 @@
     align-items: center;
     justify-content: center;
 
+    width: 100%;
     min-height: 28px;
     margin: 30px 0 0;
 
@@ -78,7 +92,7 @@
   }
 
   &__description {
-    width: 276px;
+    width: 100%;
     margin: 52px 0 0;
 
     font-size: 14px;
@@ -96,5 +110,35 @@
   &:nth-child(2) &__description,
   &:nth-child(4) &__description {
     margin-top: 24px;
+  }
+}
+
+/* DESKTOP ADAPTATION */
+
+@media (max-width: 1233px) and (min-width: 701px) {
+  .benefits {
+    height: auto;
+    margin-top: 100px;
+
+    &__menu {
+      gap: clamp(20px, 5vw, 60px);
+    }
+
+    &__cards {
+      grid-template-columns: repeat(2, minmax(0, 340px));
+      justify-content: center;
+      gap: 60px 20px;
+      width: calc(100% - 48px);
+      max-width: 700px;
+      margin-top: 62px;
+    }
+  }
+
+  .benefit-card {
+    width: 100%;
+
+    &__description {
+      width: 100%;
+    }
   }
 }

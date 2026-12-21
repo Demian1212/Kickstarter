@@ -4,7 +4,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CrazyBaby — Futuristic Wireless Speaker</title>
+    <title>CrazyBaby</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -22,8 +22,8 @@
             <img src="./src/images/Vector%20(3).svg" alt="CrazyBaby" />
           </a>
 
-          <a class="header__specs" href="#specs" aria-label="Specifications">
-            <img src="./src/images/SPECS.svg" alt="SPECS" />
+          <a class="header__specs" href="#features" aria-label="Specifications">
+            <img src="./src/images/SPECS%20(1).svg" alt="SPECS" />
           </a>
 
           <div class="header__languages" aria-label="Language selection">
@@ -145,7 +145,14 @@
             products.
           </p>
 
-          <a class="about-us__link" href="#about-us">See more about us</a>
+          <a
+            class="about-us__link"
+            href="https://crazybaby.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            See more about us
+          </a>
           <div class="about-us__line"></div>
         </div>
       </section>
@@ -160,7 +167,14 @@
             guiding component, a dome and a ring ornament.
           </p>
 
-          <a class="about-eye__link" href="#about-eye">See more about us</a>
+          <a
+            class="about-eye__link"
+            href="https://crazybaby.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            See more about us
+          </a>
           <div class="about-eye__line"></div>
         </div>
 
@@ -232,13 +246,14 @@
           questions?
         </h2>
 
-        <form class="contacts__form" action="#" method="post">
+        <form class="contacts__form" id="contact-form">
           <input
             class="contacts__email"
             type="email"
             name="email"
             placeholder="Your email"
             aria-label="Your email"
+            autocomplete="email"
             required
           />
 
@@ -275,7 +290,6 @@
       </p>
     </footer>
 
-    <!-- MENU -->
     <div class="tablet-menu" id="tablet-menu" aria-hidden="true">
       <div class="tablet-menu__header">
         <a class="tablet-menu__logo" href="#top" aria-label="CrazyBaby home">
@@ -302,12 +316,6 @@
 
         <a class="tablet-menu__link" href="#questions">GET IN TOUCH</a>
       </nav>
-
-      <div class="tablet-menu__frame">
-        <img src="./src/images/Frame%2038.svg" alt="Specifications and languages" />
-      </div>
-
-      <a class="tablet-menu__buy" href="#questions">BUY</a>
     </div>
 
     <script type="module" src="./src/scripts/main.js"></script>

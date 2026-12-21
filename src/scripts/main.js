@@ -5,7 +5,7 @@ const burger = document.querySelector('.header__burger');
 const menu = document.querySelector('.tablet-menu');
 const closeButton = document.querySelector('.tablet-menu__close');
 const menuLinks = document.querySelectorAll('.tablet-menu__link');
-const menuBuy = document.querySelector('.tablet-menu__buy');
+const contactForm = document.querySelector('.contacts__form');
 
 function openMenu() {
   if (!burger || !menu) {
@@ -30,16 +30,26 @@ function closeMenu() {
 }
 
 burger?.addEventListener('click', openMenu);
+
 closeButton?.addEventListener('click', closeMenu);
 
 menuLinks.forEach((link) => {
   link.addEventListener('click', closeMenu);
 });
 
-menuBuy?.addEventListener('click', closeMenu);
-
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape') {
     closeMenu();
   }
+});
+
+contactForm?.addEventListener('submit', (event) => {
+  event.preventDefault();
+
+  contactForm.reset();
+
+  window.scrollTo({
+    top: 0,
+    behavior: 'smooth',
+  });
 });
