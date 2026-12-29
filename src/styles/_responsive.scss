@@ -429,7 +429,7 @@
     }
   }
 
-  /* QUOTE */
+  /* GROUP 2 — QUOTE */
 
   .quote {
     position: relative;
@@ -445,7 +445,9 @@
       display: block;
       width: 233px;
       height: 189px;
+      margin: 0;
       object-fit: contain;
+      content: url('../images/Vector%20(6).svg');
     }
 
     &__text {
@@ -453,52 +455,69 @@
       z-index: 1;
       top: 60px;
       left: 0;
+      display: block;
       width: 700px;
       height: 144px;
       margin: 0;
+      padding: 0;
+      font-family: Inter, Arial, sans-serif;
       font-size: 24px;
       font-weight: 700;
+      font-style: normal;
       line-height: 36px;
+      letter-spacing: 0;
       color: #333;
       text-align: center;
     }
 
     &__avatar {
       position: absolute;
-      z-index: 1;
+      z-index: 2;
       top: 244px;
       left: 319px;
       display: block;
       width: 62px;
       height: 62px;
+      margin: 0;
       border-radius: 50%;
       object-fit: cover;
+      content: url('../images/Ellipse%20(1).svg');
     }
 
     &__name {
       position: absolute;
+      z-index: 2;
       top: 326px;
       left: 263px;
+      display: block;
       width: 174px;
       height: 22px;
       margin: 0;
+      padding: 0;
+      font-family: Inter, Arial, sans-serif;
       font-size: 16px;
       font-weight: 700;
       line-height: 22px;
+      letter-spacing: 0;
       color: #333;
       text-align: center;
     }
 
     &__position {
       position: absolute;
+      z-index: 2;
       top: 353px;
       left: 263px;
+      display: block;
       width: 174px;
       height: 21px;
       margin: 0;
+      padding: 0;
+      font-family: Inter, Arial, sans-serif;
       font-size: 14px;
       font-weight: 400;
       line-height: 21px;
+      letter-spacing: 0;
       color: #7c7c7c;
       text-align: center;
     }
