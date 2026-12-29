@@ -1,4 +1,3 @@
-
 import '../styles/main.scss';
 
 const burger = document.querySelector('.header__burger');
@@ -14,7 +13,9 @@ function openMenu() {
 
   menu.classList.add('is-open');
   menu.setAttribute('aria-hidden', 'false');
+
   burger.setAttribute('aria-expanded', 'true');
+
   document.body.classList.add('menu-is-open');
 }
 
@@ -25,11 +26,21 @@ function closeMenu() {
 
   menu.classList.remove('is-open');
   menu.setAttribute('aria-hidden', 'true');
+
   burger.setAttribute('aria-expanded', 'false');
+
   document.body.classList.remove('menu-is-open');
 }
 
-burger?.addEventListener('click', openMenu);
+burger?.addEventListener('click', () => {
+  const isOpen = menu?.classList.contains('is-open');
+
+  if (isOpen) {
+    closeMenu();
+  } else {
+    openMenu();
+  }
+});
 
 closeButton?.addEventListener('click', closeMenu);
 
@@ -47,9 +58,4 @@ contactForm?.addEventListener('submit', (event) => {
   event.preventDefault();
 
   contactForm.reset();
-
-  window.scrollTo({
-    top: 0,
-    behavior: 'smooth',
-  });
 });
